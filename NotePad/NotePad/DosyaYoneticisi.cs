@@ -26,5 +26,48 @@ namespace NotePad
                 throw new Exception($"Notlar kaydedilirken dosya hatası! Hata kodu : {ex.Message}");
             }
         }
+
+        public List<Not> NotlariYukle()
+        {
+            try
+            {
+                //Eğer uygulamayı ilk kez açıyorsak ve dosya yoksa boş liste döndür
+                if (!File.Exists(_dosyaYolu)) return new List<Not>();
+
+                string jsonVerisi = File.ReadAllText(_dosyaYolu, Encoding.UTF8);
+                
+                //jsonVerisi boş,null yada sadece boşluk varsa yeni list oluştur.
+                if (string.IsNullOrWhiteSpace(jsonVerisi)) return new List<Not>();
+
+                return JsonSerializer.Deserialize<List<Not>>(jsonVerisi) ?? new List<Not>();
+            }
+            catch (JsonException)
+            {
+                throw new Exception("Kayıt dosyası (notlar.json) bozuk olduğu için okunamadı.");
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Notlar yüklenirken beklenmeyen bir hata oluştu: {ex.Message}");
+            }
+        }
+
+        public void TxtOlarakDisaAktar(Not seciliNot, string hedefDosyaYolu)
+        {
+            try
+            {
+                using (StreamWriter writer = new StreamWriter(hedefDosyaYolu, false, Encoding.UTF8))
+                {
+                    writer.WriteLine($"Başlık: {seciliNot.Baslik}");
+                    writer.WriteLine($"Oluşturma tarihi: {seciliNot.OlusturmaTarihi:dd.MM.yyyy HH:mm}");
+                    writer.WriteLine($"Son düzenleme: {seciliNot.DuzenlemeTarihi:dd.MM.yyyy HH:mm}");
+                    writer.WriteLine(new string('-', 40));
+                    writer.WriteLine(seciliNot.Icerik);
+                }
+            }
+            catch(Exception ex)
+            {
+                throw new Exception($"Dışa aktarma başarısız: {ex.Message}");
+            }
+        }
     }
 }
