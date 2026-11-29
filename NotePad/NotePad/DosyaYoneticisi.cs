@@ -13,7 +13,7 @@ namespace NotePad
     {
         private readonly string _dosyaYolu = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "notlar.json"); // Notlar uygulamanın ana dizininde oluşturuluyor.Dosya yolu ataması
 
-        private void NotlariKaydet(List<Not> notlar)
+        public void NotlariKaydet(List<Not> notlar)
         {
             try //try catch ile notları oluşturup kaydını yapıyoruz, hata alırsak yakalamamızı sağlıyor.
             {

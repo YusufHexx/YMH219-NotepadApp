@@ -25,7 +25,7 @@ namespace NotePad
             DuzenlemeTarihi = DateTime.Now;
         }
 
-        public override string ToString() //string metodunu override ettik, tarihi aşağıdaki formatta yazacak
+        public override string ToString() //string metodunu override ettik, tarihi aşağıdaki formatta yazacak. Override etmeseydik ListBox satırlarında notların başlığı yerine sınıfın tam adını yazardı.
         {
             return $"{Baslik} ({DuzenlemeTarihi:dd.MM.yyyy HH:mm})";
         }
