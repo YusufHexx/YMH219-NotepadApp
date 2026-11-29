@@ -44,6 +44,12 @@ Fırat Üniversitesi Yazılım Mühendisliği Bölümü **Nesne Tabanlı Program
 ![Dışa Aktarma2](screenshots/disa-aktar2.png)
 
 -----------------------------------------------------
+## Bilinen Sınırlamalar ve Geliştirme Notları
+Veriler yerel olarak uygulamanın çalıştığı dizindeki notlar.json dosyasında saklanmaktadır; bulut senkronizasyonu bulunmamaktadır.
+
+İlerleyen sürümlerde RichTextBox üzerinden kalın/italik metin biçimlendirme araç çubuğu ve kategori/etiket sistemi eklenebilir.
+
+-----------------------------------------------------
 ## Geliştirici Bilgileri
 
 Ad Soyad: Yusuf Tilli
