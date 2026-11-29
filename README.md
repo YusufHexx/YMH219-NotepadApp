@@ -27,7 +27,7 @@ Fırat Üniversitesi Yazılım Mühendisliği Bölümü **Nesne Tabanlı Program
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
    git clone [https://github.com/YusufHexx/YMH219-NotepadApp.git](https://github.com/YusufHexx/YMH219-NotepadApp.git)
-2. Proje klasöründeki Notepad.slnx dosyasını Visual Studio ile açın.
+2. Proje klasöründeki NotePad.slnx dosyasını Visual Studio ile açın.
 3. Gerekli NuGet paketlerinin (varsa System.Text.Json) otomatik yüklenmesini bekleyin veya Build -> Build Solution ile projeyi derleyin.
 4. F5 tuşuna basarak veya Start butonuna tıklayarak uygulamayı çalıştırın.
 
