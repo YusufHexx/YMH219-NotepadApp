@@ -43,6 +43,7 @@ Fırat Üniversitesi Yazılım Mühendisliği Bölümü **Nesne Tabanlı Program
 ![Dışa Aktarma1](screenshots/disa-aktar1.png)
 ![Dışa Aktarma2](screenshots/disa-aktar2.png)
 
+-----------------------------------------------------
 ## Geliştirici Bilgileri
 
 Ad Soyad: Yusuf Tilli
